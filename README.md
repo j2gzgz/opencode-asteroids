@@ -43,4 +43,5 @@ Luego visita `http://localhost:3000`.
 - 3 vidas con invencibilidad temporal al reaparecer (parpadeo)
 - Asteroides se parten en fragmentos más pequeños al ser destruidos
 - Partículas de explosión al destruir asteroides
+- **Estrella fugaz** (amarilla): aparece cada 8–15 s, cruza la pantalla muy rápido y desaparece a los 5 s. No es peligrosa; destruirla da 250 puntos y a veces suelta un power-up
 - Power-up **Velocidad** (círculo cian con "V"): al destruir asteroides puede aparecer; al recogerlo, la nave se mueve el doble de rápido durante 5 s
